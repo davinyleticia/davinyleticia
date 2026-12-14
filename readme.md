@@ -7,9 +7,9 @@
 # Olá, eu sou a Letícia 👋 · Hello, I'm Letícia
  
 🇧🇷 **Professora de Educação Profissional e Tecnológica · Analista de Sistemas · Desenvolvedora**  
-🇺🇸 **Professor of Vocational and Technical Education · Systems Analyst · Software Developer**
+🇺🇸 **Vocational and Technical Education Teacher · Systems Analyst · Software Developer**
  
-👩‍🏫 ETEC Parque da Juventude  ·  💼 AFIP  ·  📘 Autora de / Author of [Aprendendo Python](https://vidal.press/_conteudo/aprendendo-python)
+👩‍🏫 Professora / Teacher (ETEC Parque da Juventude)  ·  💼 Analista de Sistemas / Systems Analyst (AFIP)  ·  📘 Autora de / Author of [Aprendendo Python](https://vidal.press/_conteudo/aprendendo-python)
  
 ## ✨ Sobre mim · About me
  
@@ -35,7 +35,6 @@
 💻 [tipsbook.com.br](https://tipsbook.com.br/): meu blog e conteúdos / my blog and content  
 🖥️ [vidal.press/meu-setup](https://vidal.press/meu-setup): meu setup / my setup  
 📧 [hello@vidal.press](mailto:hello@vidal.press): contato profissional / professional contact
-
 <div align="center">
   <img src="code.gif" width="100%" height="400px">
 </div>
